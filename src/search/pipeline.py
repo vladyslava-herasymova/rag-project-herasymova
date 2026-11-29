@@ -21,7 +21,7 @@ Here the first number is the chunk_id, and the following text is the actual text
 
 {output_format}
 
-If the answer to the question is not found in the text fragments you are givent, you must state so openly in the response. Example: "I apologize, but I was unable to find the answer to your question".
+If the answer to the question is not found in the text fragments you are givent, you must state so openly in the response. It must include the following: "I apologize, but I was unable to find the answer to your question.".
 """
 
 from pydantic import BaseModel
@@ -39,7 +39,7 @@ avg_doc_length = 0
 
 def answer(question: str):
     from chromadb import Knn, Rrf, Search
-    import llm
+    import search.llm as llm
     global embeddings
     global documents
 
@@ -63,7 +63,7 @@ def answer(question: str):
     for id in parsed.chunks_used:
          if not id - 1 in ids:
             return parsed.response, False 
-    return parsed.response, True
+    return parsed.response, True, [d[0] + 1 for d in fusion_results[:5]]
 
 def calculate_initial_data():
     import chromadb

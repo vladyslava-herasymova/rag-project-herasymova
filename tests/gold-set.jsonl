@@ -1,0 +1,35 @@
+{"request": "When did 1976 Formula One season start and end?", "response": ["25 January", "24 October"], "related_chunks": [535], "type": "Normal"}
+{"request": "Who won in 1982 Dutch Grand Prix?", "response": ["Didier Pironi"],  "related_chunks": [753], "type": "Normal"}
+{"request": "Who started from pole position in 2011 Chinese Grand Prix?", "response": ["Sebastian Vettel"], "related_chunks": [2700, 2701], "type": "Normal"}
+{"request": "Who won the 1952 Formula One season?", "response": ["Alberto Ascari"], "related_chunks": [48], "type": "Normal"}
+{"request": "When was the 2008 Chinese Grand Prix held?", "response": ["19 October"], "related_chunks": [2273], "type": "Normal"}
+{"request": "Is Dallas Grand Prix a street circuit? Answer Yes or No.", "response": ["Yes"], "related_chunks": [4047], "type": "Normal"}
+{"request": "Who won in 2022 British Grand Prix?", "response": ["Carlos Sainz"], "related_chunks": [3776], "type": "Normal"}
+{"request": "Who took pole in 2022 British Grand Prix?", "response": ["Carlos Sainz"], "related_chunks": [3776, 3777], "type": "Normal"}
+{"request": "Where is the Canadian Grand Prix held currently?", "response": ["Circuit Gilles Villeneuve", "Notre Dame Island", "Montreal"], "related_chunks": [4031], "type": "Variable"}
+{"request": "What Grand Prix is held in Shanghai International Circuit?", "response": ["Chinese Grand Prix"], "related_chunks": [4042], "type": "Normal"}
+{"request": "Which team won the Constructors' title during the 2000 Formula One World Championship", "response": ["Ferrari"], "related_chunks": [1641], "type": "Normal"}
+{"request": "Who won in 2010 Monaco Grand Prix?", "response": ["Mark Webber"], "related_chunks": [2626, 2628], "type": "Normal"}
+{"request": "On what day was the 1983 Brazilian Grand Prix held?", "response": ["13 March"], "related_chunks": [781], "type": "Normal"}
+{"request": "Is ART Grand Prix a Spanish team? Answer Yes or No.", "response": ["No"], "related_chunks": [3947], "type": "Normal"}
+{"request": "How many laps did the 2001 Spanish Grand Prix last?", "response": ["65"], "related_chunks": [1898], "type": "Normal"}
+{"request": "Over how many Grand Prix was the 2005 Formula One World Championship contested?", "response": ["19"], "related_chunks": [2063], "type": "Normal"}
+{"request": "Who won the 2015 United States Grand Prix?", "response": ["Lewis Hamilton"], "related_chunks": [3337], "type": "Normal"}
+{"request": "Who won the 1950 Dutch Grand Prix?", "response": ["Louis Rosier"], "related_chunks": [7], "type": "Normal"}
+{"request": "How many races were held during the 1952 Formula One season?", "response": ["8", "eight"], "related_chunks": [8], "type": "Variable"}
+{"request": "Where was the 2002 German Grand Prix held?", "response": ["Hockenheimring", "Hockenheim", "Baden-Wurttemberg"], "related_chunks": [1953], "type": "Variable"}
+{"request": "How many times was the Pacific Grand Prix a round of the Formula One World Championship?", "response": ["2", "two", "twice"], "related_chunks": [4184], "type": "Variable"}
+{"request": "Who started from pole position the 2003 Hungarian Grand Prix?", "response": ["Fernando Alonso"], "related_chunks": [1996, 1997], "type": "Normal"}
+{"request": "Who came third the 2003 Hungarian Grand Prix?", "response": ["Juan Pablo Montoya"], "related_chunks": [1996], "type": "Normal"}
+{"request": "What team was Kimi Raikkonen driving for during the 2007 Brazilian Grand Prix?", "response": ["Ferrari"], "related_chunks": [2166, 2167, 2168], "type": "Normal"}
+{"request": "What is the formal name of the 2008 Hungarian Grand Prix?", "response": ["Formula 1 ING Magyar Nagydij 2008"], "related_chunks": [2307], "type": "Normal"}
+{"request": "Did Michael Schumacher win both the 2003 Italian Grand Prix and the 2003 Spanish Grand Prix? Answer Yes or No.", "response": ["Yes"], "related_chunks": [1999, 2006], "type": "Combined"}
+{"request": "Which race was held earlier, the 2005 Malaysian Grand Prix, or the 2005 Hungarian Grand Prix? Reply with just a name.", "response": ["Malaysian Grand Prix"], "related_chunks": [2081, 2074], "type": "Combined"}
+{"request": "Did Jenson Button win the 2009 Bahrain Grand Prix, the 2009 Chinese Grand Prix, neither or both?", "response": ["Bahrain Grand Prix"], "related_chunks": [2392, 2407], "type": "Combined"}
+{"request": "Which driver finished on podium (first, second or third) during both the 2013 British Grand Prix and the 2013 Japanese Grand Prix?", "response": ["Mark Webber"], "related_chunks": [2964, 3006], "type": "Combined"}
+{"request": "Which race did Charles Leclerc win: 2022 Mexico City Grand Prix, 2022 Saudi Arabian Grand Prix, both or neither?", "response": ["Neither"], "related_chunks": [3822, 3829, 3830],  "type": "Combined"}
+{"request": "Which race was held in October, the 2022 United States Grand Prix, the 2022 Japanese Grand Prix, both or neither?", "response": ["Both"], "related_chunks": [3844, 3819, 3820, 3821],  "type": "Combined"}
+{"request": "What happened during the 2026 Japanese Grand Prix?", "response": [], "related_chunks": [], "type": "Negative"}
+{"request": "Who won the 2024 Formula One Season?", "response": [], "related_chunks": [], "type": "Negative"}
+{"request": "Who started from pole during the 2025 Dutch Grand Prix?", "response": [], "related_chunks": [], "type": "Negative"}
+{"request": "Who won the 2016 Italian Grand Prix?", "response": [], "related_chunks": [], "type": "Negative"}

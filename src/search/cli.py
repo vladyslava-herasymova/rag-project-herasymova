@@ -5,7 +5,7 @@ import sys
 question = sys.argv[1]
 print("Let me think for a bit...")
 start = time.time()
-answer, is_sure = pipeline.answer(question)
+answer, is_sure, _ = pipeline.answer(question)
 end = time.time()
 print(f"The program was thinking for {end - start} seconds.")
 if (is_sure):
